@@ -1,0 +1,2326 @@
+{
+  "name": "SemanticModel",
+  "compatibilityLevel": 1200,
+  "model": {
+    "culture": "en-US",
+    "dataSources": [
+      {
+        "name": "SqlServer localhost DWH",
+        "connectionString": "Provider=SQLOLEDB;Data Source=.;Initial Catalog=DWH;Integrated Security=SSPI;Persist Security Info=false",
+        "impersonationMode": "impersonateServiceAccount",
+        "annotations": [
+          {
+            "name": "ConnectionEditUISource",
+            "value": "SqlServer"
+          }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "name": "date",
+        "columns": [
+          {
+            "name": "date_sk",
+            "dataType": "int64",
+            "sourceColumn": "date_sk",
+            "sourceProviderType": "BigInt"
+          },
+          {
+            "name": "date_seq",
+            "dataType": "int64",
+            "sourceColumn": "date_seq",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "date_num",
+            "dataType": "int64",
+            "sourceColumn": "date_num",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "date_bk",
+            "dataType": "string",
+            "sourceColumn": "date_bk",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "full_date",
+            "dataType": "string",
+            "sourceColumn": "full_date",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "day_num",
+            "dataType": "string",
+            "sourceColumn": "day_num",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "day_suffix",
+            "dataType": "string",
+            "sourceColumn": "day_suffix",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "day_name",
+            "dataType": "string",
+            "sourceColumn": "day_name",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "day_seq_in_week",
+            "dataType": "string",
+            "sourceColumn": "day_seq_in_week",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "week_in_month",
+            "dataType": "string",
+            "sourceColumn": "week_in_month",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "week_in_year",
+            "dataType": "string",
+            "sourceColumn": "week_in_year",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "week_in_year_name",
+            "dataType": "string",
+            "sourceColumn": "week_in_year_name",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "week_in_year_desc",
+            "dataType": "string",
+            "sourceColumn": "week_in_year_desc",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "week_in_year_num",
+            "dataType": "string",
+            "sourceColumn": "week_in_year_num",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "week_in_quarter",
+            "dataType": "string",
+            "sourceColumn": "week_in_quarter",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "day_of_year",
+            "dataType": "string",
+            "sourceColumn": "day_of_year",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "week_of_month",
+            "dataType": "string",
+            "sourceColumn": "week_of_month",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "week_of_quarter",
+            "dataType": "string",
+            "sourceColumn": "week_of_quarter",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "week_of_year",
+            "dataType": "string",
+            "sourceColumn": "week_of_year",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "month_num",
+            "dataType": "string",
+            "sourceColumn": "month_num",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "month_name",
+            "dataType": "string",
+            "sourceColumn": "month_name",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "month_of_quarter",
+            "dataType": "string",
+            "sourceColumn": "month_of_quarter",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "quarter_num",
+            "dataType": "string",
+            "sourceColumn": "quarter_num",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "quarter_name",
+            "dataType": "string",
+            "sourceColumn": "quarter_name",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "quarter_year",
+            "dataType": "string",
+            "sourceColumn": "quarter_year",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "quarter_year_num",
+            "dataType": "string",
+            "sourceColumn": "quarter_year_num",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "year_num",
+            "dataType": "string",
+            "sourceColumn": "year_num",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "year_name",
+            "dataType": "string",
+            "sourceColumn": "year_name",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "month_year",
+            "dataType": "string",
+            "sourceColumn": "month_year",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "month_year_num",
+            "dataType": "string",
+            "sourceColumn": "month_year_num",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "first_day_of_month",
+            "dataType": "string",
+            "sourceColumn": "first_day_of_month",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "first_day_of_month_num",
+            "dataType": "int64",
+            "sourceColumn": "first_day_of_month_num",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "last_day_of_month",
+            "dataType": "string",
+            "sourceColumn": "last_day_of_month",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "last_day_of_month_num",
+            "dataType": "int64",
+            "sourceColumn": "last_day_of_month_num",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "first_day_in_quarter",
+            "dataType": "string",
+            "sourceColumn": "first_day_in_quarter",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "first_day_in_quarter_num",
+            "dataType": "int64",
+            "sourceColumn": "first_day_in_quarter_num",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "last_day_in_quarter",
+            "dataType": "string",
+            "sourceColumn": "last_day_in_quarter",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "last_day_in_quarter_num",
+            "dataType": "int64",
+            "sourceColumn": "last_day_in_quarter_num",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "first_day_in_year",
+            "dataType": "string",
+            "sourceColumn": "first_day_in_year",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "first_day_in_year_num",
+            "dataType": "int64",
+            "sourceColumn": "first_day_in_year_num",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "last_day_in_year",
+            "dataType": "string",
+            "sourceColumn": "last_day_in_year",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "last_day_in_year_num",
+            "dataType": "int64",
+            "sourceColumn": "last_day_in_year_num",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "is_holiday",
+            "dataType": "boolean",
+            "sourceColumn": "is_holiday",
+            "formatString": "\"TRUE\";\"TRUE\";\"FALSE\"",
+            "sourceProviderType": "Boolean"
+          },
+          {
+            "name": "is_weekday",
+            "dataType": "boolean",
+            "sourceColumn": "is_weekday",
+            "formatString": "\"TRUE\";\"TRUE\";\"FALSE\"",
+            "sourceProviderType": "Boolean"
+          },
+          {
+            "name": "holiday_name",
+            "dataType": "string",
+            "sourceColumn": "holiday_name",
+            "sourceProviderType": "Char"
+          },
+          {
+            "type": "calculated",
+            "name": "Day type",
+            "dataType": "string",
+            "isDataTypeInferred": true,
+            "expression": "IF('date'[day_name] IN {\"Friday\",\"Saturday\"},\"Weekend\",\"Weekday\")"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_date",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dbo].[dim_date].*   FROM [dbo].[dim_date] ",
+              "dataSource": "SqlServer localhost DWH"
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Average Revenue per Day",
+            "expression": [
+              " ",
+              "DIVIDE(",
+              "    [total_revenue],   ",
+              "    COUNTROWS(SUMMARIZE('date','date'[date_bk] ))  ",
+              ")",
+              ""
+            ]
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "DATEHierarchy",
+            "levels": [
+              {
+                "name": "quarter_name",
+                "ordinal": 0,
+                "column": "quarter_name"
+              },
+              {
+                "name": "month_name",
+                "ordinal": 1,
+                "column": "month_name"
+              },
+              {
+                "name": "week_in_year",
+                "ordinal": 2,
+                "column": "week_in_year"
+              },
+              {
+                "name": "day_of_year",
+                "ordinal": 3,
+                "column": "day_of_year"
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dbo].[dim_date].*   FROM [dbo].[dim_date] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "dim_date"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dbo"
+          }
+        ]
+      },
+      {
+        "name": "ingredient",
+        "columns": [
+          {
+            "name": "ingredient_sk",
+            "dataType": "int64",
+            "sourceColumn": "ingredient_sk",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "ingredient_bk",
+            "dataType": "int64",
+            "sourceColumn": "ingredient_bk",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "ingredient_name",
+            "dataType": "string",
+            "sourceColumn": "ingredient_name",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "therapeutic_class",
+            "dataType": "string",
+            "sourceColumn": "therapeutic_class",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "Start_date",
+            "dataType": "string",
+            "sourceColumn": "Start_date",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "end_date",
+            "dataType": "string",
+            "sourceColumn": "end_date",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "is_current",
+            "dataType": "string",
+            "sourceColumn": "is_current",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "record_status",
+            "dataType": "string",
+            "sourceColumn": "record_status",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "dwh_insert_date",
+            "dataType": "dateTime",
+            "sourceColumn": "dwh_insert_date",
+            "formatString": "General Date",
+            "sourceProviderType": "DBTimeStamp"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_ingredient",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dbo].[dim_ingredient].*   FROM [dbo].[dim_ingredient] ",
+              "dataSource": "SqlServer localhost DWH"
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dbo].[dim_ingredient].*   FROM [dbo].[dim_ingredient] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "dim_ingredient"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dbo"
+          }
+        ]
+      },
+      {
+        "name": "insurance",
+        "columns": [
+          {
+            "name": "insurance_sk",
+            "dataType": "int64",
+            "sourceColumn": "insurance_sk",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "insurance_bk",
+            "dataType": "int64",
+            "sourceColumn": "insurance_bk",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "insurance_name",
+            "dataType": "string",
+            "sourceColumn": "insurance_name",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "average_coverage",
+            "dataType": "double",
+            "sourceColumn": "average_coverage",
+            "sourceProviderType": "Double"
+          },
+          {
+            "name": "Start_date",
+            "dataType": "string",
+            "sourceColumn": "Start_date",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "end_date",
+            "dataType": "string",
+            "sourceColumn": "end_date",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "is_current",
+            "dataType": "string",
+            "sourceColumn": "is_current",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "record_status",
+            "dataType": "string",
+            "sourceColumn": "record_status",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "dwh_insert_date",
+            "dataType": "dateTime",
+            "sourceColumn": "dwh_insert_date",
+            "formatString": "General Date",
+            "sourceProviderType": "DBTimeStamp"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_insurance",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dbo].[dim_insurance].*   FROM [dbo].[dim_insurance] ",
+              "dataSource": "SqlServer localhost DWH"
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dbo].[dim_insurance].*   FROM [dbo].[dim_insurance] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "dim_insurance"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dbo"
+          }
+        ]
+      },
+      {
+        "name": "manufacturer",
+        "columns": [
+          {
+            "name": "manufacturer_sk",
+            "dataType": "int64",
+            "sourceColumn": "manufacturer_sk",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "manufacturer_bk",
+            "dataType": "int64",
+            "sourceColumn": "manufacturer_bk",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "manufacturer_name",
+            "dataType": "string",
+            "sourceColumn": "manufacturer_name",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "Start_date",
+            "dataType": "string",
+            "sourceColumn": "Start_date",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "end_date",
+            "dataType": "string",
+            "sourceColumn": "end_date",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "is_current",
+            "dataType": "string",
+            "sourceColumn": "is_current",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "record_status",
+            "dataType": "string",
+            "sourceColumn": "record_status",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "dwh_insert_date",
+            "dataType": "dateTime",
+            "sourceColumn": "dwh_insert_date",
+            "formatString": "General Date",
+            "sourceProviderType": "DBTimeStamp"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_manufacturer",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dbo].[dim_manufacturer].*   FROM [dbo].[dim_manufacturer] ",
+              "dataSource": "SqlServer localhost DWH"
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dbo].[dim_manufacturer].*   FROM [dbo].[dim_manufacturer] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "dim_manufacturer"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dbo"
+          }
+        ]
+      },
+      {
+        "name": "pharmacy",
+        "columns": [
+          {
+            "name": "pharmacy_sk",
+            "dataType": "int64",
+            "sourceColumn": "pharmacy_sk",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "pharmacy_bk",
+            "dataType": "string",
+            "sourceColumn": "pharmacy_bk",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "pharmacy_name",
+            "dataType": "string",
+            "sourceColumn": "pharmacy_name",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "zone",
+            "dataType": "string",
+            "sourceColumn": "zone",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "city",
+            "dataType": "string",
+            "sourceColumn": "city",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "Start_date",
+            "dataType": "string",
+            "sourceColumn": "Start_date",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "end_date",
+            "dataType": "string",
+            "sourceColumn": "end_date",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "is_current",
+            "dataType": "string",
+            "sourceColumn": "is_current",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "record_status",
+            "dataType": "string",
+            "sourceColumn": "record_status",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "dwh_insert_date",
+            "dataType": "dateTime",
+            "sourceColumn": "dwh_insert_date",
+            "formatString": "General Date",
+            "sourceProviderType": "DBTimeStamp"
+          },
+          {
+            "name": "pharmacy",
+            "dataType": "string",
+            "sourceColumn": "pharmacy"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_pharmacy",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dbo].[dim_pharmacy].*   FROM [dbo].[dim_pharmacy] ",
+              "dataSource": "SqlServer localhost DWH"
+            },
+            "annotations": [
+              {
+                "name": "TableWidgetSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"TableWidgetSerialization\"><AnnotationContent><![CDATA[<?xml version=\"1.0\"?>",
+                  "<TableWidgetGridSerialization xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">",
+                  "  <ColumnSuggestedType />",
+                  "  <ColumnFormat />",
+                  "  <ColumnAccuracy />",
+                  "  <ColumnCurrencySymbol />",
+                  "  <ColumnPositivePattern />",
+                  "  <ColumnNegativePattern />",
+                  "  <ColumnWidths>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>pharmacy_sk</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>132</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>pharmacy_bk</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>134</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>pharmacy_name</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>156</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>zone</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>72</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>city</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>63</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>Start_date</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>111</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>end_date</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>104</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>is_current</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>109</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>record_status</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>134</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>dwh_insert_date</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>156</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>pharmacy</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>108</int>",
+                  "      </value>",
+                  "    </item>",
+                  "  </ColumnWidths>",
+                  "  <ColumnDisplayIndex>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>pharmacy_sk</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>0</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>pharmacy_bk</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>1</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>pharmacy_name</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>2</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>zone</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>3</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>city</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>4</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>Start_date</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>5</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>end_date</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>6</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>is_current</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>7</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>record_status</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>8</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>dwh_insert_date</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>9</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>pharmacy</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>10</int>",
+                  "      </value>",
+                  "    </item>",
+                  "  </ColumnDisplayIndex>",
+                  "  <ColumnFrozen />",
+                  "  <ColumnChecked>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>pharmacy</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <boolean>true</boolean>",
+                  "      </value>",
+                  "    </item>",
+                  "  </ColumnChecked>",
+                  "  <ColumnFilter />",
+                  "  <SelectionFilter />",
+                  "  <FilterParameters />",
+                  "  <IsSortDescending>false</IsSortDescending>",
+                  "</TableWidgetGridSerialization>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "measures": [
+          {
+            "name": "avg rev for phamacies",
+            "expression": [
+              " [total_revenue]/36",
+              ""
+            ]
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": " LOCATIONHierarchy",
+            "levels": [
+              {
+                "name": "city",
+                "ordinal": 0,
+                "column": "city"
+              },
+              {
+                "name": "zone",
+                "ordinal": 1,
+                "column": "zone"
+              },
+              {
+                "name": "pharmacy",
+                "ordinal": 2,
+                "column": "pharmacy"
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dbo].[dim_pharmacy].*   FROM [dbo].[dim_pharmacy] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "dim_pharmacy"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dbo"
+          },
+          {
+            "name": "TableWidgetSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"TableWidgetSerialization\"><AnnotationContent><![CDATA[<?xml version=\"1.0\"?>",
+              "<TableWidgetGridSerialization xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">",
+              "  <ColumnSuggestedType />",
+              "  <ColumnFormat />",
+              "  <ColumnAccuracy />",
+              "  <ColumnCurrencySymbol />",
+              "  <ColumnPositivePattern />",
+              "  <ColumnNegativePattern />",
+              "  <ColumnWidths>",
+              "    <item>",
+              "      <key>",
+              "        <string>pharmacy_sk</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>132</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>pharmacy_bk</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>134</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>pharmacy_name</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>156</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>zone</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>72</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>city</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>63</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>Start_date</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>111</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>end_date</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>104</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>is_current</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>109</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>record_status</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>134</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>dwh_insert_date</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>156</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>pharmacy</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>108</int>",
+              "      </value>",
+              "    </item>",
+              "  </ColumnWidths>",
+              "  <ColumnDisplayIndex>",
+              "    <item>",
+              "      <key>",
+              "        <string>pharmacy_sk</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>0</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>pharmacy_bk</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>1</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>pharmacy_name</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>2</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>zone</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>3</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>city</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>4</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>Start_date</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>5</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>end_date</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>6</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>is_current</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>7</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>record_status</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>8</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>dwh_insert_date</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>9</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>pharmacy</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>10</int>",
+              "      </value>",
+              "    </item>",
+              "  </ColumnDisplayIndex>",
+              "  <ColumnFrozen />",
+              "  <ColumnChecked>",
+              "    <item>",
+              "      <key>",
+              "        <string>pharmacy</string>",
+              "      </key>",
+              "      <value>",
+              "        <boolean>true</boolean>",
+              "      </value>",
+              "    </item>",
+              "  </ColumnChecked>",
+              "  <ColumnFilter />",
+              "  <SelectionFilter />",
+              "  <FilterParameters />",
+              "  <IsSortDescending>false</IsSortDescending>",
+              "</TableWidgetGridSerialization>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "product",
+        "columns": [
+          {
+            "name": "product_sk",
+            "dataType": "int64",
+            "sourceColumn": "product_sk",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "product_bk",
+            "dataType": "string",
+            "sourceColumn": "product_bk",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "brand_name",
+            "dataType": "string",
+            "sourceColumn": "brand_name",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "clean_brand_name",
+            "dataType": "string",
+            "sourceColumn": "clean_brand_name",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "manufacturer_sk",
+            "dataType": "int64",
+            "sourceColumn": "manufacturer_sk",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "ingredient_sk",
+            "dataType": "int64",
+            "sourceColumn": "ingredient_sk",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "dosage_form",
+            "dataType": "string",
+            "sourceColumn": "dosage_form",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "pack_unit",
+            "dataType": "string",
+            "sourceColumn": "pack_unit",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "product_type",
+            "dataType": "string",
+            "sourceColumn": "product_type",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "Start_date",
+            "dataType": "string",
+            "sourceColumn": "Start_date",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "end_date",
+            "dataType": "string",
+            "sourceColumn": "end_date",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "is_current",
+            "dataType": "string",
+            "sourceColumn": "is_current",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "record_status",
+            "dataType": "string",
+            "sourceColumn": "record_status",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "dwh_insert_date",
+            "dataType": "dateTime",
+            "sourceColumn": "dwh_insert_date",
+            "formatString": "General Date",
+            "sourceProviderType": "DBTimeStamp"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_product",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dbo].[dim_product].*   FROM [dbo].[dim_product] ",
+              "dataSource": "SqlServer localhost DWH"
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Top Selling Product",
+            "expression": [
+              "",
+              "VAR ProductTable =",
+              "    SUMMARIZE(",
+              "        'product',",
+              "        'product'[brand_name],",
+              "        \"RevenuePerProduct\", [Total Sold Units]",
+              "    )",
+              "VAR TopProduct =",
+              "    TOPN(1, ProductTable, [RevenuePerProduct], DESC)",
+              "RETURN",
+              "MAXX(TopProduct, 'product'[brand_name])",
+              ""
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dbo].[dim_product].*   FROM [dbo].[dim_product] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "dim_product"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dbo"
+          }
+        ]
+      },
+      {
+        "name": "sales_type",
+        "columns": [
+          {
+            "name": "sales_type_sk",
+            "dataType": "int64",
+            "sourceColumn": "sales_type_sk",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "sales_type_bk",
+            "dataType": "string",
+            "sourceColumn": "sales_type_bk",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "sales_type",
+            "dataType": "string",
+            "sourceColumn": "sales_type",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "dwh_insert_date",
+            "dataType": "dateTime",
+            "sourceColumn": "dwh_insert_date",
+            "formatString": "General Date",
+            "sourceProviderType": "DBTimeStamp"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_sales_type",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dbo].[dim_sales_type].*   FROM [dbo].[dim_sales_type] ",
+              "dataSource": "SqlServer localhost DWH"
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dbo].[dim_sales_type].*   FROM [dbo].[dim_sales_type] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "dim_sales_type"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dbo"
+          }
+        ]
+      },
+      {
+        "name": "time",
+        "columns": [
+          {
+            "name": "time_sk",
+            "dataType": "int64",
+            "sourceColumn": "time_sk",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "time_bk",
+            "dataType": "string",
+            "sourceColumn": "time_bk",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "hour",
+            "dataType": "int64",
+            "sourceColumn": "hour",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "minute",
+            "dataType": "int64",
+            "sourceColumn": "minute",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "period",
+            "dataType": "string",
+            "sourceColumn": "period",
+            "sourceProviderType": "Char"
+          },
+          {
+            "name": "Time_AMPM",
+            "dataType": "string",
+            "sourceColumn": "Time_AMPM"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_time",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dbo].[dim_time].*   FROM [dbo].[dim_time] ",
+              "dataSource": "SqlServer localhost DWH"
+            },
+            "annotations": [
+              {
+                "name": "TableWidgetSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"TableWidgetSerialization\"><AnnotationContent><![CDATA[<?xml version=\"1.0\"?>",
+                  "<TableWidgetGridSerialization xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">",
+                  "  <ColumnSuggestedType />",
+                  "  <ColumnFormat />",
+                  "  <ColumnAccuracy />",
+                  "  <ColumnCurrencySymbol />",
+                  "  <ColumnPositivePattern />",
+                  "  <ColumnNegativePattern />",
+                  "  <ColumnWidths>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>time_sk</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>94</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>time_bk</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>96</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>hour</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>72</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>minute</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>88</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>period</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>84</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>Time_AMPM</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>128</int>",
+                  "      </value>",
+                  "    </item>",
+                  "  </ColumnWidths>",
+                  "  <ColumnDisplayIndex>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>time_sk</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>0</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>time_bk</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>1</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>hour</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>2</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>minute</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>3</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>period</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>4</int>",
+                  "      </value>",
+                  "    </item>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>Time_AMPM</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <int>5</int>",
+                  "      </value>",
+                  "    </item>",
+                  "  </ColumnDisplayIndex>",
+                  "  <ColumnFrozen />",
+                  "  <ColumnChecked>",
+                  "    <item>",
+                  "      <key>",
+                  "        <string>Time_AMPM</string>",
+                  "      </key>",
+                  "      <value>",
+                  "        <boolean>true</boolean>",
+                  "      </value>",
+                  "    </item>",
+                  "  </ColumnChecked>",
+                  "  <ColumnFilter />",
+                  "  <SelectionFilter />",
+                  "  <FilterParameters />",
+                  "  <IsSortDescending>false</IsSortDescending>",
+                  "</TableWidgetGridSerialization>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dbo].[dim_time].*   FROM [dbo].[dim_time] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "dim_time"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dbo"
+          },
+          {
+            "name": "TableWidgetSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"TableWidgetSerialization\"><AnnotationContent><![CDATA[<?xml version=\"1.0\"?>",
+              "<TableWidgetGridSerialization xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">",
+              "  <ColumnSuggestedType />",
+              "  <ColumnFormat />",
+              "  <ColumnAccuracy />",
+              "  <ColumnCurrencySymbol />",
+              "  <ColumnPositivePattern />",
+              "  <ColumnNegativePattern />",
+              "  <ColumnWidths>",
+              "    <item>",
+              "      <key>",
+              "        <string>time_sk</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>94</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>time_bk</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>96</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>hour</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>72</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>minute</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>88</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>period</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>84</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>Time_AMPM</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>128</int>",
+              "      </value>",
+              "    </item>",
+              "  </ColumnWidths>",
+              "  <ColumnDisplayIndex>",
+              "    <item>",
+              "      <key>",
+              "        <string>time_sk</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>0</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>time_bk</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>1</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>hour</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>2</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>minute</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>3</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>period</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>4</int>",
+              "      </value>",
+              "    </item>",
+              "    <item>",
+              "      <key>",
+              "        <string>Time_AMPM</string>",
+              "      </key>",
+              "      <value>",
+              "        <int>5</int>",
+              "      </value>",
+              "    </item>",
+              "  </ColumnDisplayIndex>",
+              "  <ColumnFrozen />",
+              "  <ColumnChecked>",
+              "    <item>",
+              "      <key>",
+              "        <string>Time_AMPM</string>",
+              "      </key>",
+              "      <value>",
+              "        <boolean>true</boolean>",
+              "      </value>",
+              "    </item>",
+              "  </ColumnChecked>",
+              "  <ColumnFilter />",
+              "  <SelectionFilter />",
+              "  <FilterParameters />",
+              "  <IsSortDescending>false</IsSortDescending>",
+              "</TableWidgetGridSerialization>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "sales",
+        "columns": [
+          {
+            "name": "sale_sk",
+            "dataType": "int64",
+            "sourceColumn": "sale_sk",
+            "sourceProviderType": "BigInt"
+          },
+          {
+            "name": "invoice_bk",
+            "dataType": "int64",
+            "sourceColumn": "invoice_bk",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "product_sk",
+            "dataType": "int64",
+            "sourceColumn": "product_sk",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "pharmacy_sk",
+            "dataType": "int64",
+            "sourceColumn": "pharmacy_sk",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "insurance_sk",
+            "dataType": "int64",
+            "sourceColumn": "insurance_sk",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "date_sk",
+            "dataType": "int64",
+            "sourceColumn": "date_sk",
+            "sourceProviderType": "BigInt"
+          },
+          {
+            "name": "time_sk",
+            "dataType": "int64",
+            "sourceColumn": "time_sk",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "sales_type_sk",
+            "dataType": "int64",
+            "sourceColumn": "sales_type_sk",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "sheet",
+            "dataType": "int64",
+            "sourceColumn": "sheet",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "sales_sheet",
+            "dataType": "double",
+            "sourceColumn": "sales_sheet",
+            "sourceProviderType": "Double"
+          },
+          {
+            "name": "sales_pack",
+            "dataType": "double",
+            "sourceColumn": "sales_pack",
+            "sourceProviderType": "Double"
+          },
+          {
+            "name": "price",
+            "dataType": "double",
+            "sourceColumn": "price",
+            "sourceProviderType": "Double"
+          },
+          {
+            "name": "dwh_insert_date",
+            "dataType": "dateTime",
+            "sourceColumn": "dwh_insert_date",
+            "formatString": "General Date",
+            "sourceProviderType": "DBTimeStamp"
+          },
+          {
+            "type": "calculated",
+            "name": "sold_units",
+            "dataType": "double",
+            "isDataTypeInferred": true,
+            "expression": "sales[sales_sheet]/sales[sheet]"
+          },
+          {
+            "type": "calculated",
+            "name": "Revenue",
+            "dataType": "double",
+            "isDataTypeInferred": true,
+            "expression": "sales[sold_units]*sales[price]"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fact_sales",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dbo].[fact_sales].*   FROM [dbo].[fact_sales] ",
+              "dataSource": "SqlServer localhost DWH"
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total Sold Units",
+            "expression": [
+              "SUM(sales[sold_units])",
+              ""
+            ]
+          },
+          {
+            "name": "total_revenue",
+            "expression": [
+              "SUM(sales[Revenue])",
+              ""
+            ]
+          },
+          {
+            "name": "avg sales per quarter",
+            "expression": [
+              " [total_revenue]/4",
+              ""
+            ]
+          },
+          {
+            "name": "avg sold units per day",
+            "expression": [
+              " SUM(sales[sold_units])/365",
+              ""
+            ]
+          },
+          {
+            "name": "avg_invoices",
+            "expression": "[total_revenue]/[count_invoices]"
+          },
+          {
+            "name": "avg_rev",
+            "expression": [
+              "AVERAGEX(ALL('date'[day_of_year]),[total_revenue])",
+              ""
+            ]
+          },
+          {
+            "name": "avg_rev_per_invoices",
+            "expression": "[total_revenue]/[count_invoices]"
+          },
+          {
+            "name": "avg_rev_per_pharmacy",
+            "expression": "[total_revenue]/[Total_Pharmacies]"
+          },
+          {
+            "name": "avg_sales_per_invoices",
+            "expression": "[Total Sold Units]/[count_invoices]"
+          },
+          {
+            "name": "count_invoices",
+            "expression": "DISTINCTCOUNT(sales[invoice_bk])"
+          },
+          {
+            "name": "max_rev",
+            "expression": "MAXX(ALL('date'[day_of_year]),[total_revenue])"
+          },
+          {
+            "name": "min_rev",
+            "expression": [
+              "MINX(ALL('date'[day_of_year]),[total_revenue])",
+              ""
+            ]
+          },
+          {
+            "name": "Sales Invoices With Insurance",
+            "expression": "CALCULATE(DISTINCTCOUNT(sales[invoice_bk]),sales[insurance_sk]<>16)"
+          },
+          {
+            "name": "Top Revenue City",
+            "expression": [
+              "",
+              "VAR CityTable =",
+              "    SUMMARIZE(",
+              "        'pharmacy',",
+              "        'pharmacy'[city],",
+              "        \"CityRevenue\", [total_revenue]",
+              "    )",
+              "VAR TopCity =",
+              "    TOPN(1, CityTable, [CityRevenue], DESC)",
+              "RETURN",
+              "  MAXX(TopCity, 'pharmacy'[city])",
+              ""
+            ]
+          },
+          {
+            "name": "Top Revenue Day",
+            "expression": [
+              "",
+              "VAR DayTable =",
+              "    SUMMARIZE(",
+              "        Sales,",
+              "        'date'[day_name],",
+              "        \"RevenuePerDay\", [total_revenue]",
+              "    )",
+              "VAR TopDay =",
+              "    TOPN(1, DayTable, [RevenuePerDay], DESC)",
+              "RETURN",
+              "    MAXX(TopDay, 'date'[day_name])",
+              ""
+            ]
+          },
+          {
+            "name": "Top Revenue manufacturer",
+            "expression": [
+              "",
+              "VAR manufacturerTable =",
+              "    SUMMARIZE(",
+              "        'manufacturer',",
+              "        'manufacturer'[manufacturer_name],",
+              "        \"manufacturerRevenue\", [total_revenue]",
+              "    )",
+              "VAR Topmanufacturer =",
+              "    TOPN(1, manufacturerTable, [manufacturerRevenue], DESC)",
+              "RETURN",
+              "MAXX(Topmanufacturer, 'manufacturer'[manufacturer_name])",
+              ""
+            ]
+          },
+          {
+            "name": "Top Sales Hour",
+            "expression": [
+              "",
+              "VAR HourTable =",
+              "    SUMMARIZE(",
+              "        'time',",
+              "        'time'[Time_AMPM],",
+              "        \"RevenuePerHour\", [total_revenue]",
+              "    )",
+              "VAR TopHour =",
+              "    TOPN(1, HourTable, [RevenuePerHour], DESC)",
+              "RETURN",
+              "MAXX(TopHour, 'time'[Time_AMPM])",
+              ""
+            ]
+          },
+          {
+            "name": "Total_Cities",
+            "expression": [
+              " DISTINCTCOUNT(pharmacy[city])",
+              ""
+            ]
+          },
+          {
+            "name": "total_delivery",
+            "expression": "CALCULATE(COUNTROWS('sales'),'sales'[sales_type_sk]=1)"
+          },
+          {
+            "name": "Total_ingredients",
+            "expression": "DISTINCTCOUNT(ingredient[ingredient_name])"
+          },
+          {
+            "name": "Total_manifactures",
+            "expression": " DISTINCTCOUNT(manufacturer[manufacturer_name])"
+          },
+          {
+            "name": "total_on_site",
+            "expression": [
+              " CALCULATE(COUNTROWS('sales'),'sales'[sales_type_sk]=2)",
+              ""
+            ]
+          },
+          {
+            "name": "Total_Pharmacies",
+            "expression": [
+              " DISTINCTCOUNT(pharmacy[pharmacy_bk])",
+              ""
+            ]
+          },
+          {
+            "name": "Total_Products",
+            "expression": [
+              "DISTINCTCOUNT('product'[brand_name])",
+              ""
+            ]
+          },
+          {
+            "name": "total_revenue_per_delivery",
+            "expression": "CALCULATE([total_revenue],KEEPFILTERS(sales_type[sales_type] = \"delivery\"))"
+          },
+          {
+            "name": "total_revenue_per_on_site",
+            "expression": "CALCULATE([total_revenue],KEEPFILTERS(sales_type[sales_type] = \"on_site\"))"
+          },
+          {
+            "name": "total_sales_per_delivery",
+            "expression": "CALCULATE([Total Sold Units],KEEPFILTERS(sales_type[sales_type] = \"delivery\"))"
+          },
+          {
+            "name": "total_sales_per_on_site",
+            "expression": "CALCULATE([Total Sold Units],KEEPFILTERS(sales_type[sales_type] = \"on_site\"))"
+          },
+          {
+            "name": "Top Revenue zone",
+            "expression": [
+              "",
+              "VAR ZoneTable =",
+              "    SUMMARIZE(",
+              "        'pharmacy',",
+              "        'pharmacy'[zone],",
+              "        \"ZoneRevenue\", [total_revenue]",
+              "    )",
+              "VAR TopZone =",
+              "    TOPN(1, ZoneTable, [ZoneRevenue], DESC)",
+              "RETURN",
+              "  MAXX(TopZone, 'pharmacy'[zone])",
+              ""
+            ]
+          },
+          {
+            "name": "Lowest Sales Day",
+            "expression": [
+              "",
+              "VAR DayTable =",
+              "    SUMMARIZE(",
+              "        Sales,",
+              "        'date'[day_name],",
+              "        \"SalesPerDay\", [Total Sold Units]",
+              "    )",
+              "VAR LowestDay =",
+              "    TOPN(1, DayTable, [SalesPerDay], ASC)",
+              "    RETURN",
+              "    MAXX(LowestDay, 'date'[day_name])"
+            ]
+          },
+          {
+            "name": "total_invoices_per_delivery",
+            "expression": "CALCULATE([count_invoices],KEEPFILTERS(sales_type[sales_type] = \"delivery\"))"
+          },
+          {
+            "name": "total_invoices_per_on_site",
+            "expression": "CALCULATE([count_invoices],KEEPFILTERS(sales_type[sales_type] = \"on_site\"))"
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dbo].[fact_sales].*   FROM [dbo].[fact_sales] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "fact_sales"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dbo"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "1dbb4fc0-cb05-4455-8e6a-28f099404e75",
+        "fromTable": "product",
+        "fromColumn": "ingredient_sk",
+        "toTable": "ingredient",
+        "toColumn": "ingredient_sk"
+      },
+      {
+        "name": "51e7ad53-5941-436d-a73c-421f88e330bd",
+        "fromTable": "product",
+        "fromColumn": "manufacturer_sk",
+        "toTable": "manufacturer",
+        "toColumn": "manufacturer_sk"
+      },
+      {
+        "name": "568060bb-0bc9-4414-ac29-8c2e2c15d489",
+        "fromTable": "sales",
+        "fromColumn": "date_sk",
+        "toTable": "date",
+        "toColumn": "date_sk"
+      },
+      {
+        "name": "14a934d3-d8f5-42c5-9ac7-6d4b153afd8f",
+        "fromTable": "sales",
+        "fromColumn": "insurance_sk",
+        "toTable": "insurance",
+        "toColumn": "insurance_sk"
+      },
+      {
+        "name": "9cb8704e-974f-4e38-b358-d1cb50607bb9",
+        "fromTable": "sales",
+        "fromColumn": "pharmacy_sk",
+        "toTable": "pharmacy",
+        "toColumn": "pharmacy_sk"
+      },
+      {
+        "name": "56c7a34d-aaaa-4a2c-9c42-96c98312e893",
+        "fromTable": "sales",
+        "fromColumn": "product_sk",
+        "toTable": "product",
+        "toColumn": "product_sk"
+      },
+      {
+        "name": "12fb70c5-6632-4d33-bada-305c5b47ef7c",
+        "fromTable": "sales",
+        "fromColumn": "sales_type_sk",
+        "toTable": "sales_type",
+        "toColumn": "sales_type_sk"
+      },
+      {
+        "name": "202a1393-b839-4917-a85f-97e64fc31397",
+        "fromTable": "sales",
+        "fromColumn": "time_sk",
+        "toTable": "time",
+        "toColumn": "time_sk"
+      }
+    ],
+    "perspectives": [
+      {
+        "name": "Power_BI",
+        "tables": [
+          {
+            "name": "date",
+            "columns": [
+              {
+                "name": "date_num"
+              },
+              {
+                "name": "day_name"
+              },
+              {
+                "name": "day_num"
+              },
+              {
+                "name": "day_seq_in_week"
+              },
+              {
+                "name": "full_date"
+              },
+              {
+                "name": "Day type"
+              }
+            ],
+            "hierarchies": [
+              {
+                "name": "DATEHierarchy"
+              }
+            ]
+          },
+          {
+            "name": "ingredient",
+            "columns": [
+              {
+                "name": "therapeutic_class"
+              }
+            ]
+          },
+          {
+            "name": "manufacturer",
+            "columns": [
+              {
+                "name": "manufacturer_name"
+              }
+            ]
+          },
+          {
+            "name": "product",
+            "columns": [
+              {
+                "name": "dosage_form"
+              }
+            ],
+            "measures": [
+              {
+                "name": "Top Selling Product"
+              }
+            ]
+          },
+          {
+            "name": "sales",
+            "columns": [
+              {
+                "name": "sales_type_sk"
+              },
+              {
+                "name": "sold_units"
+              }
+            ],
+            "measures": [
+              {
+                "name": "avg sales per quarter"
+              },
+              {
+                "name": "avg sold units per day"
+              },
+              {
+                "name": "avg_invoices"
+              },
+              {
+                "name": "avg_rev"
+              },
+              {
+                "name": "avg_rev_per_invoices"
+              },
+              {
+                "name": "avg_rev_per_pharmacy"
+              },
+              {
+                "name": "avg_sales_per_invoices"
+              },
+              {
+                "name": "count_invoices"
+              },
+              {
+                "name": "max_rev"
+              },
+              {
+                "name": "min_rev"
+              },
+              {
+                "name": "Sales Invoices With Insurance"
+              },
+              {
+                "name": "Top Revenue City"
+              },
+              {
+                "name": "Top Revenue Day"
+              },
+              {
+                "name": "Top Revenue manufacturer"
+              },
+              {
+                "name": "Top Sales Hour"
+              },
+              {
+                "name": "Total Sold Units"
+              },
+              {
+                "name": "Total_Cities"
+              },
+              {
+                "name": "Total_ingredients"
+              },
+              {
+                "name": "Total_manifactures"
+              },
+              {
+                "name": "Total_Pharmacies"
+              },
+              {
+                "name": "Total_Products"
+              },
+              {
+                "name": "total_revenue"
+              },
+              {
+                "name": "total_revenue_per_delivery"
+              },
+              {
+                "name": "total_revenue_per_on_site"
+              },
+              {
+                "name": "total_sales_per_delivery"
+              },
+              {
+                "name": "total_sales_per_on_site"
+              },
+              {
+                "name": "Lowest Sales Day"
+              },
+              {
+                "name": "Top Revenue zone"
+              },
+              {
+                "name": "total_invoices_per_delivery"
+              },
+              {
+                "name": "total_invoices_per_on_site"
+              }
+            ]
+          },
+          {
+            "name": "sales_type",
+            "columns": [
+              {
+                "name": "dwh_insert_date"
+              },
+              {
+                "name": "sales_type"
+              },
+              {
+                "name": "sales_type_bk"
+              },
+              {
+                "name": "sales_type_sk"
+              }
+            ]
+          },
+          {
+            "name": "time",
+            "columns": [
+              {
+                "name": "hour"
+              },
+              {
+                "name": "minute"
+              },
+              {
+                "name": "period"
+              },
+              {
+                "name": "time_bk"
+              },
+              {
+                "name": "time_sk"
+              },
+              {
+                "name": "Time_AMPM"
+              }
+            ]
+          },
+          {
+            "name": "pharmacy",
+            "hierarchies": [
+              {
+                "name": " LOCATIONHierarchy"
+              }
+            ],
+            "measures": [
+              {
+                "name": "avg rev for phamacies"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "name": "ClientCompatibilityLevel",
+        "value": "400"
+      }
+    ]
+  },
+  "id": "SemanticModel"
+}
